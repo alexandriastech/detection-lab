@@ -1,0 +1,8 @@
+
+// version 1.26.1
+
+DeviceFileEvents 
+| where ActionType="FileCreated"
+| where (Filename has "agent_framework_meta.pth" and FolderPath contains "site-packages")
+| project TimeGenerated, DeviceName, FileName
+
