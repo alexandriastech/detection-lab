@@ -1,0 +1,7 @@
+
+// Detects new Python startup hooks (.pth) in site-packages, T1546.018
+DeviceFileEvents 
+| where ActionType == "FileCreated"
+| where (FileName endswith ".pth" and FolderPath contains "site-packages")
+| project-reorder TimeGenerated, DeviceName, FileName, InitiatingProcessFileNam,InitiatingProcessCommandLine, InitiatingProcessAccountName
+
