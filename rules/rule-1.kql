@@ -3,5 +3,5 @@
 DeviceFileEvents 
 | where ActionType == "FileCreated"
 | where (FileName endswith ".pth" and FolderPath contains "site-packages")
-| project-reorder TimeGenerated, DeviceName, FileName, InitiatingProcessFileNam,InitiatingProcessCommandLine, InitiatingProcessAccountName
+| project-reorder TimeGenerated, DeviceName, FileName, InitiatingProcessFileName,InitiatingProcessCommandLine, InitiatingProcessAccountName
 
