@@ -1,5 +1,4 @@
-// Looks back to 1 hour search window for a silence of 15 minutes
-let search_window = 1h;
+let search_window = 7d;
 let silence_threshold = 15m;
 Heartbeat
 | where TimeGenerated > ago(search_window)
