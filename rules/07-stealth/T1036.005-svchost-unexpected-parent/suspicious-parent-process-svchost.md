@@ -27,7 +27,7 @@ Known false positives include:
 The priority is set to medium under all conditions.
 
 # Validation
-Validation can occur for this ADS by performing the following execution on a MacOS host: 
+Validation can occur for this ADS by performing the following execution on a Windows host: 
 ```
 ```
 
