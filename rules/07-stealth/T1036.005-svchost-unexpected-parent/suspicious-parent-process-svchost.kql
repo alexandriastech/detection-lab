@@ -1,0 +1,6 @@
+DeviceProcessEvents
+| where TimeGenerated > ago(12h)
+| where InitiatingProcessFileName !~ "services.exe"
+and FileName =~ "svchost.exe"
+| project-reorder TimeGenerated, InitiatingProcessCommandLine, ProcessCommandLine
+| order by TimeGenerated asc
